@@ -1,0 +1,7 @@
+{
+  "name": "CineStream",
+  "description": "A high-performance cinematic movie browsing platform built with React and Tailwind CSS, featuring a Netflix-inspired dark aesthetic.",
+  "version": "1.0.0",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
